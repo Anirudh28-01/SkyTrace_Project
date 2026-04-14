@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Old/duplicate model folders
+Old Model/
+new model/
+
+# Database (auto-generated)
+users.db
+*.db
+
+# Temporary/test images
+1000834164244036115_ash.png
+1002653297254493116_ash.png
+predictions.png
+
+# Old draft model file
+model_1.py
+
+# Presentation notes
+presentation_script.md
+
+# Misc
+wallpaper.jpg
+*.log
+*.tmp
+*.bak
+*.swp
